@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap CSS</title>
+    <link 
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"/>
+    <link rel="stylesheet" href="bootstrap.css">
+</head>
+<body>
+    <nav class="navbar bg-primary fixed-top navbar-expand-lg">
+        <div class="container-fluid">
+        <a href="#" class="navbar-brand">Brand Name</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNavAtMarkup">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+        <div class="navbar-nav">
+            <a class="nav-link" href="#">Home</a>
+            <a class="nav-link" href="#">Contact</a>
+            <a class="nav-link" href="#">About Us</a>
+        </div>
+        </div>
+        <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+             <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+        </div>
+    </nav>
+    <div class="container">
+        <h2>Bootstrap Demo</h2>
+        <div class="card" style="width: 18rem;">
+            <img src="photo.jpg" class="card-img-top" />
+            <div class="card-body">
+                <h5 class="card-title">Card title</h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                <a href="#" class="btn btn-primary">go somewhere</a>
+            </div>
+        </div>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Minima cumque voluptatum numquam tempora et est illum molestias esse, reiciendis expedita vitae eum aperiam architecto fugit dolor totam blanditiis necessitatibus omnis?
+        Maxime nobis temporibus quis a, modi dolore quos in, repellendus praesentium esse placeat minima quo, dignissimos reprehenderit nisi tenetur incidunt. Voluptates soluta voluptatibus ut aut error totam, maxime autem sed?
+        Iure iste accusantium reiciendis corrupti quis illo perspiciatis quam voluptates explicabo repudiandae delectus incidunt quod voluptas deserunt ducimus eaque, aspernatur minus impedit! Labore dolor consequatur, aspernatur eos accusantium nam quibusdam.
+        Doloribus suscipit tempore deserunt corrupti, neque nam harum dolores error eum minima, dignissimos laboriosam laborum ut nulla, enim iure. Aspernatur officia quaerat omnis mollitia ipsa quo architecto adipisci, expedita commodi.
+        Delectus facilis quam eaque voluptatem reiciendis quo quos excepturi voluptatibus asperiores ratione odio expedita sit possimus repellat dolorem ullam, aperiam in minus aliquam mollitia perspiciatis voluptate maxime dolores. Ipsa, fugiat?</p>
+    
+        <button type="button" class="btn btn-primary">Base class</button>
+        <button type="button" class="btn btn-outline-primary">Base class</button>
+        <button type="button" class="btn btn-outline-success btn-lg">Base class</button>
+        <button type="button" class="btn btn-outline-danger btn-sm" disabled>Base class</button>
+
+        <a href="#" class="btn btn-outline-dark">Google me</a> <br>
+
+        <h3>Notification<span class="bage bg-success rounded-pill">100+</span></h3>
+
+        <br>
+        <button class="btn btn-primary">Followers <span class="bage bg-dark rounded-pill"> 100+ </span></button>
+        <br>
+        <div class="alert alert-danger alert-dismissible">Download Failed! <button class="btn-close" data-bs-dismiss="alert"></button></div> 
+
+        <div class="container">
+            <div class="row">
+               <div class="col-xl-4 bg-success">one</div>
+               <div class="col-xl-8 bg-danger">two</div>
+            </div>
+            
+            <br>
+            <div class="row">
+               <div class="col-md-3 bg-success">one</div>
+               <div class="col-md-5 bg-danger">two</div>
+               <div class="col-md-4 bg-success">three</div>
+            </div>
+        </div>
+        <br>
+        <div class="row align-item-center">
+            <div class="col bg-success">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Amet id consequuntur, ab perspiciatis officiis quisquam eum quos corporis adipisci error suscipit ea, cumque accusantium architecto iusto iste exercitationem vel quam.</div>
+            <div class="col bg-warning">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Earum incidunt nisi quia non ab? Enim, neque. Itaque aut deserunt qui? Quod qui cumque numquam sequi dolores nulla eum exercitationem harum. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Optio totam repellendus, nobis id quia tenetur earum sint. Quidem porro libero ea distinctio aperiam nemo. Perferendis quas ullam sapiente eligendi fugit.</div>
+            <div class="col bg-success">Lorem ipsum dolor sit amet consectetur adipisicing elit. Error, sequi? Ipsa, aut quaerat quae itaque, corrupti unde minima est facere repellat ut cum nesciunt maiores officia quia quo beatae praesentium.</div>
+            <div class="col bg-warning align-self-start">Lorem ipsum dolor sit amet consectetur adipisicing elit. Error, sequi? Ipsa, aut quaerat quae itaque, corrupti unde minima est facere repellat ut cum nesciunt maiores officia quia quo beatae praesentium.</div>
+            
+            </div>
+        </div>
+
+        <div class="container">
+            <h2>Form Demo</h2>
+            <form>
+                <div class="row">
+                <div class="mb-3 col">
+                <label class="form-label" for="email">Email</label>
+                <input type="text" class="form-control" placeholder="email" id="email">
+            </div>
+
+            <div class="md-3 col">
+                <label class="form-label" for="password">password</label>
+                <input type="password" class="form-control" placeholder="password" id="password">
+            </div>
+            </div>
+
+            <div class="md-3">
+                <select class="form-select">
+                    <option selected>select something</option>
+                    <option value="1">one</option>
+                    <option value="2">two</option>
+                    <option value="3">three</option>
+                </select>
+
+                <div class="normal md-3">
+                    <label for="agree">Agree</label>
+                    <input type="checkbox" id="agree">
+                </div>
+
+                <div class="md-3 form-check">
+                    <label for="agreebs" class="form-check-label">Agree</label>
+                    <input type="checkbox" id="agreebs" class="form-check-input">
+                </div>
+
+                <div class="md-3 form-check">
+                    <label for="radiobs" class="form-check-label">yes/no</label>
+                    <input type="radio" id="radiobs" class="form-check-input">
+                </div>
+
+                 <div class="form-check form-switch md-3">
+                    <input class="form-check-input" type="checkbox" role="switch" id="switchCheckDefault">
+                    <label class="form-check-label" for="switchCheckDefault">Default switch checkbox input</label>
+                </div>
+            </div>
+            </form>
+
+            <h2>Assignment Question</h2>
+
+            <h1 class="text-center">Pricing</h1>
+            <p class="text-center">Please cheackout the most effective payment moderls</p>
+            <div class="row text-center justify-content-evenly">
+                 <div class="card col-sm-5 col-md-3 mb-3 me-3">
+                    <div class="card-header">
+                        <h4>Free</h4>
+                    </div>
+                    <div class="card-boby">
+                        <h1 class="card-title">$0 / mo</h1>
+                        <ul class="list-unstyled">
+                            <li>10 user include</li>
+                            <li>2 GB storage</li>
+                            <li>Email support</li>
+                        </ul>
+                        <button href="#" class="btn btn-outline-primary">Sign up for free</button>
+                    </div>
+                 </div>
+                 <div class="card col-sm-5 col-md-3 mb-3 me-3">
+                    <div class="card-header">
+                        <h4>Pro</h4>
+                    </div>
+                    <div class="card-body">
+                        <h1 class="card-title">$15 / mo</h1>
+                        <ul class="list-unstyled">
+                            <li>20 usear include</li>
+                            <li>10 GB storage</li>
+                            <li>Priority email support</li>
+                        </ul>
+                        <button href="#" class="btn btn-primary">Get started</button>
+                    </div>
+                 </div>
+                 <div class="card col-sm-10 col-md-3 mb-3 me-3">
+                    <div class="card-header">
+                        <h4>Enterprice</h4>
+                    </div>
+                    <div class="card-body">
+                        <h1 class="card-title">$29 / mo</h1>
+                        <ul class="list-unstyled">
+                            <li>30 usear include</li>
+                            <li>15 GB storage</li>
+                            <li>phone and email support</li>
+                        </ul>
+                        <button href="#" class="btn btn-primary">Contact Us</button>   
+                    </div>
+                 </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script> 
+</body>
+</html>
